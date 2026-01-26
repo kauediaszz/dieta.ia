@@ -1,0 +1,97 @@
+/* Container principal */
+.register-container {
+  display: flex;
+  gap: 80px; /* distância entre imagem e form */
+  justify-content: flex-start; /* alinhado à esquerda */
+  align-items: flex-start;
+  margin-top: 50px;
+  padding-left: 50px;
+  flex-wrap: wrap; /* permite quebrar linha */
+}
+
+
+/* Card */
+.register-card {
+  width: 300px;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Corpo do card (título, texto e botão) */
+.register-card .card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Formulário */
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 250px;
+}
+
+/* Botão estilo Figma */
+.btn-figma {
+  width: 100%;
+  max-width: 200px;
+  height: 50px;
+  border-radius: 24.5px;
+  border: none;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.1) 0%,
+    rgba(0, 0, 0, 0.1) 100%
+  ), linear-gradient(90deg, #ff0037 0%, #ff004c 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-transform: uppercase;
+  font-family: 'Roboto Mono', monospace;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: -0.48px;
+  color: black;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 250px;
+  gap: 10px;
+}
+
+.btn-figma:hover {
+  opacity: 0.9;
+}
+
+/* Responsividade para telas pequenas */
+@media (max-width: 768px) {
+  .register-container {
+    flex-direction: column;
+    padding-left: 20px;
+    padding-right: 20px;
+    gap: 30px;
+    align-items: center;
+  }
+
+  .register-card,
+  .register-form,
+  .register-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+  }
+
+  .register-image img {
+    height: auto;
+  }
+  .btn-figma {
+    max-width: 100%;
+    font-size: 14px;
+    height: 45px;
+  }
+}
+

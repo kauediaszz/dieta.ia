@@ -1,0 +1,259 @@
+/* calculation.css */
+
+.calc-container {
+  display: flex;
+  width: 100vw;
+  min-height: 100vh;
+  background-color: #f9f9f7;
+}
+
+/* Painel Esquerdo */
+.calc-sidebar {
+  flex: 0 0 40%; /* Ocupa 40% da largura */
+  background-color: #00e4be;
+  color: #000000;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  border-radius: 0 60px 60px 0; /* Arredondado apenas na direita */
+}
+
+.logo-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 60px;
+}
+
+.calc-sidebar h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 5rem;
+  line-height: 1.1;
+  font-weight: 400;
+  margin-bottom: 25px;
+}
+
+.calc-sidebar p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  opacity: 0.9;
+  max-width: 300px;
+}
+
+/* Painel Direito */
+.calc-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative; /* Necessário para o Nav fixar no topo desta área */
+}
+
+.calc-nav-header {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Navbar específico da página Calculation: fundo fixo e cores de texto */
+.calc-nav-header .navigation {
+  display: inline-flex;
+  gap: 24px;
+  background: #ff0054; /* cor fixa */
+  padding: 12px 24px;
+  border-radius: 999px;
+}
+
+.calc-nav-header .navigation .nav-item {
+  background: none;
+  border: none;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  color: #000000; /* itens padrão em preto */
+}
+
+.calc-nav-header .navigation .nav-item.inactive {
+  color: rgba(0,0,0,0.7);
+}
+
+.calc-nav-header .navigation .nav-item.active {
+  color: #ffffff; /* item ativo em branco */
+  font-weight: 700;
+}
+
+
+.calc-form-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  max-width: 450px;
+  padding-bottom: 50px;
+}
+
+.form-title {
+  font-size: 2rem;
+  font-family: 'Bebas Neue', sans-serif;
+  color: #1a1a1a;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+/* Formulário e Inputs */
+.input-group {
+  margin-bottom: 12px;
+}
+
+.input-group input, 
+.input-group select {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  background-color: #ffffff;
+  font-size: 1rem;
+  color: #333;
+}
+
+.btn-calculate {
+  width: 100%;
+  padding: 18px;
+  background-color: #1a9a73;
+  color: white;
+  border: none;
+  border-radius: 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.btn-calculate:hover {
+  background-color: #148361;
+  transform: translateY(-2px);
+}
+
+.btn-back-link {
+  background: none;
+  border: none;
+  color: #888;
+  margin-top: 20px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 0.9rem;
+}
+
+/* Estilos do wizard */
+.wizard-card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.wizard-progress {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.wizard-question {
+  margin-top: 12px;
+}
+
+.question-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.select-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option-btn {
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid #e6e6e6;
+  background: #fafafa;
+  cursor: pointer;
+  text-align: left;
+}
+
+.option-btn:hover { background: #f1f1f1; }
+
+.input-form { display: flex; flex-direction: column; gap: 12px; }
+.input-number, .input-textarea { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #ddd; }
+
+.actions-row { display: flex; justify-content: space-between; gap: 12px; }
+.btn-back, .btn-next { padding: 10px 14px; border-radius: 10px; border: none; cursor: pointer; }
+.btn-back { background: #f0f0f0; }
+.btn-next { background: #ff0054; color: white; }
+
+/* Resultado */
+.result-card { background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+.result-json { background: #f7f7f7; padding: 12px; border-radius: 8px; max-height: 360px; overflow: auto; white-space: pre-wrap; }
+.result-actions { margin-top: 12px; }
+
+/* Overlay de loading e erro */
+.overlay-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.9);
+  border-radius: 12px;
+  margin: 0 24px;
+  padding: 12px;
+  font-weight: 600;
+}
+
+.loading-lines { margin-top: 12px; color:#444; }
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 5px solid rgba(0,0,0,0.08);
+  border-top-color: #ff0054;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.error-box {
+  background: #fff6f6;
+  border: 1px solid #ffd6d6;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 8px;
+}
+.error-box p { margin: 0 0 8px 0; color: #a00; font-weight: 600; }
+
+
+
+/* Ajuste Responsivo */
+@media (max-width: 1024px) {
+  .calc-sidebar { flex: 0 0 45%; }
+}
+
+@media (max-width: 768px) {
+  .calc-container { flex-direction: column; }
+  .calc-sidebar { 
+    flex: none; 
+    width: 100%; 
+    border-radius: 0 0 40px 40px; 
+    padding: 40px;
+  }
+}
