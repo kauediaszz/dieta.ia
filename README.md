@@ -1,16 +1,123 @@
-# React + Vite
+# 🥗 Dieta IA
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação web moderna focada em **experiência do usuário, lógica de negócio e organização de código**, desenvolvida para demonstrar **habilidade prática com React.js e Node.js**, seguindo padrões utilizados no mercado.
 
-Currently, two official plugins are available:
+> 🚀 **Status:** Front-end em desenvolvimento | Backend (Node.js) planejado
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🎯 Objetivo do Projeto
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+O **Dieta IA** foi criado com dois focos principais:
 
-## Expanding the ESLint configuration
+1. **Demonstrar domínio técnico em React.js e JavaScript moderno**
+2. Servir como **projeto de portfólio**, evidenciando organização, boas práticas e pensamento de produto
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Além disso, o projeto simula um cenário real de aplicação que futuramente contará com **backend em Node.js**, regras de negócio mais avançadas e integração com Inteligência Artificial.
+
+Este repositório foi estruturado para mostrar que o desenvolvedor:
+
+* Entende componentização
+* Trabalha bem com estados e lógica
+* Consegue estruturar aplicações escaláveis
+
+---
+
+## 🧱 Tecnologias Utilizadas
+
+### Front-end
+
+* **React.js** – Biblioteca principal para criação da interface
+* **Vite** – Ferramenta de build rápida para projetos React
+* **JavaScript (ES6+)**
+* **CSS puro** – Estilização manual dos componentes
+* **Bootstrap (uso parcial)** – Utilizado em alguns componentes para acelerar a construção de layout e responsividade
+
+> Não há backend, banco de dados ou consumo de API nesta versão.
+
+---
+
+## 🗂️ Estrutura Geral do Projeto
+
+* `src/pages/`
+
+  * `Home.jsx` – Página inicial
+  * `Calculation.jsx` – Fluxo de perguntas e cálculos
+  * `Result.jsx` – Página de resultado final
+
+* `src/components/`
+
+  * Componentes reutilizáveis (ex: navegação)
+
+* `src/styles/`
+
+  * Arquivos CSS separados por página
+
+---
+
+## 🧠 Lógica do Projeto (Resumo)
+
+* Projeto criado com **Vite + React**
+
+* Estrutura organizada desde o início
+
+* **Home**: tela inicial com botão para iniciar
+
+* **Calculation**:
+
+  * Perguntas exibidas uma por vez (wizard)
+  * Perguntas definidas em um array (`QUESTIONS`)
+  * Respostas salvas em estado
+
+* **Navegação**:
+
+  * Controle por estado
+  * Sem React Router nesta fase
+
+* **Validações**:
+
+  * Apenas dados válidos permitem avançar
+
+* **Cálculos**:
+
+  * IMC e gasto calórico diário (TDEE)
+  * Processados no Front-end
+
+* **Result**:
+
+  * Exibe os resultados
+  * Indica futura integração com IA
+
+---
+
+## 🚧 Limitações Atuais
+
+* ❌ Não possui backend
+* ❌ Não salva dados do usuário
+* ❌ Não gera dieta automaticamente
+* ❌ Não possui autenticação
+
+---
+
+## 🚀 Próximos Passos (Futuro)
+
+* Integração com backend (Node.js ou Python)
+* Consumo de API de Inteligência Artificial
+* Geração automática de dietas
+* Autenticação de usuários
+* Histórico de dietas
+
+---
+
+## 👨‍💻 Autor
+
+Projeto desenvolvido para fins educacionais, com foco em:
+
+* Aprendizado de React
+* Organização de código
+* Lógica de formulários
+* Estruturação de aplicações Front-end
+
+---
+
+📌 **Observação:** Este projeto representa uma base sólida de Front-end pronta para escalar.
