@@ -1,25 +1,30 @@
 # 🥗 Dieta IA
 
-Aplicação web moderna focada em **experiência do usuário, lógica de negócio e organização de código**, desenvolvida para demonstrar **habilidade prática com React.js e Node.js**, seguindo padrões utilizados no mercado.
+Minha primeira experiência prática desenvolvendo uma aplicação Front-end do zero. O **Dieta IA** foi meu primeiro projeto utilizando React.js, criado com o objetivo de colocar em prática meus conhecimentos em JavaScript, componentização, gerenciamento de estados e construção de interfaces.
 
-> 🚀 **Status:** Front-end em desenvolvimento | Backend (Node.js) planejado
+O projeto nasceu como uma aplicação web para planejamento alimentar, permitindo que o usuário informe suas características físicas e objetivos para receber informações personalizadas.
+
+> 🚀 **Status:** Primeira versão Front-end desenvolvida | Ideia posteriormente expandida em um projeto Mobile.
 
 ---
 
 ## 🎯 Objetivo do Projeto
 
-O **Dieta IA** foi criado com dois focos principais:
+O **Dieta IA** surgiu como meu primeiro projeto Front-end, com dois objetivos principais:
 
-1. **Demonstrar domínio técnico em React.js e JavaScript moderno**
-2. Servir como **projeto de portfólio**, evidenciando organização, boas práticas e pensamento de produto
+1. Aplicar na prática meus primeiros conhecimentos em React.js e JavaScript moderno.
+2. Desenvolver uma aplicação organizada, funcional e com possibilidade de expansão.
 
-Além disso, o projeto simula um cenário real de aplicação que futuramente contará com **backend em Node.js**, regras de negócio mais avançadas e integração com Inteligência Artificial.
+Mais do que um exercício acadêmico, o projeto representou meu primeiro passo no desenvolvimento de aplicações web, permitindo explorar conceitos fundamentais e transformar uma ideia em uma solução funcional.
 
-Este repositório foi estruturado para mostrar que o desenvolvedor:
+Durante o desenvolvimento, trabalhei conceitos importantes como:
 
-* Entende componentização
-* Trabalha bem com estados e lógica
-* Consegue estruturar aplicações escaláveis
+- Componentização e reutilização de código.
+- Gerenciamento de estados com React.
+- Manipulação de dados e formulários.
+- Lógica de negócio no Front-end.
+- Organização de pastas e componentes.
+- Construção de interfaces responsivas.
 
 ---
 
@@ -27,97 +32,66 @@ Este repositório foi estruturado para mostrar que o desenvolvedor:
 
 ### Front-end
 
-* **React.js** – Biblioteca principal para criação da interface
-* **Vite** – Ferramenta de build rápida para projetos React
-* **JavaScript (ES6+)**
-* **CSS puro** – Estilização manual dos componentes
-* **Bootstrap (uso parcial)** – Utilizado em alguns componentes para acelerar a construção de layout e responsividade
+- **React.js** – Biblioteca principal para construção da interface.
+- **Vite** – Ferramenta de build para o projeto.
+- **JavaScript (ES6+)** – Lógica e funcionalidades.
+- **CSS puro** – Estilização dos componentes.
+- **Bootstrap** – Utilizado parcialmente para auxiliar na construção de layouts e responsividade.
 
-> Não há backend, banco de dados ou consumo de API nesta versão.
-
----
-
-## 🗂️ Estrutura Geral do Projeto
-
-* `src/pages/`
-
-  * `Home.jsx` – Página inicial
-  * `Calculation.jsx` – Fluxo de perguntas e cálculos
-  * `Result.jsx` – Página de resultado final
-
-* `src/components/`
-
-  * Componentes reutilizáveis (ex: navegação)
-
-* `src/styles/`
-
-  * Arquivos CSS separados por página
+> Esta versão foi desenvolvida sem integração com backend, banco de dados ou consumo de APIs.
 
 ---
 
-## 🧠 Lógica do Projeto (Resumo)
+## 🗂️ Estrutura do Projeto
 
-* Projeto criado com **Vite + React**
+- `src/pages/`
+  - `Home.jsx` – Página inicial.
+  - `Calculation.jsx` – Fluxo de perguntas e cálculos.
+  - `Result.jsx` – Apresentação dos resultados.
 
-* Estrutura organizada desde o início
+- `src/components/`
+  - Componentes reutilizáveis, como navegação.
 
-* **Home**: tela inicial com botão para iniciar
-
-* **Calculation**:
-
-  * Perguntas exibidas uma por vez (wizard)
-  * Perguntas definidas em um array (`QUESTIONS`)
-  * Respostas salvas em estado
-
-* **Navegação**:
-
-  * Controle por estado
-  * Sem React Router nesta fase
-
-* **Validações**:
-
-  * Apenas dados válidos permitem avançar
-
-* **Cálculos**:
-
-  * IMC e gasto calórico diário (TDEE)
-  * Processados no Front-end
-
-* **Result**:
-
-  * Exibe os resultados
-  * Indica futura integração com IA
+- `src/styles/`
+  - Arquivos CSS organizados por página.
 
 ---
 
-## 🚧 Limitações Atuais
+## 🧠 Funcionalidades Desenvolvidas
 
-* ❌ Não possui backend
-* ❌ Não salva dados do usuário
-* ❌ Não gera dieta automaticamente
-* ❌ Não possui autenticação
-
----
-
-## 🚀 Próximos Passos (Futuro)
-
-* Integração com backend (Node.js ou Python)
-* Consumo de API de Inteligência Artificial
-* Geração automática de dietas
-* Autenticação de usuários
-* Histórico de dietas
+- Tela inicial para apresentação da aplicação.
+- Formulário interativo com perguntas exibidas individualmente (Wizard).
+- Armazenamento das respostas utilizando estados do React.
+- Validação de informações antes de avançar.
+- Cálculo de IMC.
+- Estimativa do gasto calórico diário (TDEE).
+- Exibição dos resultados com base nas informações fornecidas.
 
 ---
 
-## 👨‍💻 Autor
+## 🚧 Limitações da Primeira Versão
 
-Projeto desenvolvido para fins educacionais, com foco em:
-
-* Aprendizado de React
-* Organização de código
-* Lógica de formulários
-* Estruturação de aplicações Front-end
+- Não possui backend integrado.
+- Não possui persistência de dados.
+- Não conta com autenticação de usuários.
+- Não realiza geração automática de dietas por Inteligência Artificial.
 
 ---
 
-📌 **Observação:** Este projeto representa uma base sólida de Front-end pronta para escalar.
+## 📱 Evolução do Projeto
+
+Após desenvolver minha primeira versão Front-end, decidi dar continuidade à ideia em um novo repositório, levando o **Dieta IA para o ambiente Mobile**.
+
+Essa evolução permitiu explorar novas tecnologias, ampliar as funcionalidades da aplicação e transformar a ideia inicial em um projeto mais completo.
+
+A versão Mobile representa a continuidade do aprendizado iniciado neste projeto, conectando meus primeiros conhecimentos em React com novos desafios de desenvolvimento de aplicações.
+
+---
+
+## 👨‍💻 Sobre o Desenvolvimento
+
+Este projeto marcou meu primeiro contato prático com o desenvolvimento Front-end utilizando React.js.
+
+Durante sua construção, comecei a compreender como estruturar aplicações, organizar componentes, trabalhar com estados e implementar regras de negócio diretamente na interface.
+
+Mais do que o resultado final, o Dieta IA representa uma etapa importante da minha evolução como desenvolvedor: **uma ideia que começou como meu primeiro projeto Front-end e que posteriormente evoluiu para uma aplicação Mobile.**
